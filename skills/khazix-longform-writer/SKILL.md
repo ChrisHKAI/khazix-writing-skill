@@ -1,7 +1,7 @@
 ---
 name: khazix-longform-writer
 description: >-
-  Distilled long-form Chinese writing skill modeled on the 2026 187-article
+  Distilled long-form Chinese writing skill modeled on the 2026 192-article
   empirical corpus of Khazix (@Khazix0918) for X Articles and WeChat Official
   Account essays. Use when the user asks to write, rewrite, or de-AI-ify a
   long-form Chinese tech/AI review, tutorial, workflow retrospective, industry
@@ -44,6 +44,8 @@ description: >-
   - 讀完一本好書或名校公開課（如《人生設計課》《人生意義設計課》），不寫傳統讀書筆記，而是提煉書中核心診斷框架並封裝成一段讀者可直接複製運行的交互式 AI Prompt，文末收束於「答案其實一直都在你自己身上」。
 - **人物專訪 / 行業深度觀察 / 個人成長敘事**：
   - 可用極簡六字起筆（`故事是這樣的。`）或具體場景入場，拿掉生硬編號，用口語轉場自然流淌推進，靠人物細節與歷史／文化參照層層剝開。
+  - **空間折疊紀實變體**：寫紀念日或宏大時代題時，用一個具體地理座標做「樓內三階層切片 → 樓下體力底座與具體物價台詞」上下折疊對比，拒絕空泛抒情。
+  - **概念深評變體**：寫純方法論或產業抽象題時，先拋「極端尺度思想實驗＋算術代價」（如同時調度 3,000 個 Agent 的驗收成本），章節全部寫成動詞短語（「……的能力」），每節用自家實戰案例＋一句冷峻警句收束。
 
 ### 必備三大節奏齒輪
 1. **開頭 4 句黃金定律**：第一句就碰到具體事件、時間戳或反常事實，前四句內交待「發生了什麼 ＋ 我的真實體感」，嚴禁宏大背景廢話開頭。
@@ -77,5 +79,5 @@ description: >-
 
 ## 參考文獻（按需載入）
 
-- 深入理解 184 篇實證規律、四大隱喻母題庫與人設張力：讀取 [references/style-distillation.md](./references/style-distillation.md)
+- 深入理解 192 篇實證規律、四大隱喻母題庫與人設張力：讀取 [references/style-distillation.md](./references/style-distillation.md)
 - 套用三大高頻文體模板或執行 60 秒終審清單：讀取 [references/templates-and-checklists.md](./references/templates-and-checklists.md)
