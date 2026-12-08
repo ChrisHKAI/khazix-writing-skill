@@ -1,7 +1,7 @@
 ---
 name: khazix-longform-writer
 description: >-
-  Distilled long-form Chinese writing skill modeled on the 2026 193-article
+  Distilled long-form Chinese writing skill modeled on the 2026 194-article
   empirical corpus of Khazix (@Khazix0918) for X Articles and WeChat Official
   Account essays. Use when the user asks to write, rewrite, or de-AI-ify a
   long-form Chinese tech/AI review, tutorial, workflow retrospective, industry
@@ -80,5 +80,5 @@ description: >-
 
 ## 參考文獻（按需載入）
 
-- 深入理解 193 篇實證規律、四大隱喻母題庫與人設張力：讀取 [references/style-distillation.md](./references/style-distillation.md)
+- 深入理解 194 篇實證規律、四大隱喻母題庫與人設張力：讀取 [references/style-distillation.md](./references/style-distillation.md)
 - 套用三大高頻文體模板或執行 60 秒終審清單：讀取 [references/templates-and-checklists.md](./references/templates-and-checklists.md)
