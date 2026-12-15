@@ -1,7 +1,7 @@
 ---
 name: khazix-longform-writer
 description: >-
-  Distilled long-form Chinese writing skill modeled on the 2026 199-article
+  Distilled long-form Chinese writing skill modeled on the 2026 200-article
   empirical corpus of Khazix (@Khazix0918) for X Articles and WeChat Official
   Account essays. Use when the user asks to write, rewrite, or de-AI-ify a
   long-form Chinese tech/AI review, tutorial, workflow retrospective, industry
@@ -46,7 +46,7 @@ description: >-
 - **人物專訪 / 行業深度觀察 / 個人成長敘事**：
   - 可用極簡六字起筆（`故事是這樣的。`）或具體場景入場，拿掉生硬編號，用口語轉場自然流淌推進，靠人物細節與歷史／文化參照層層剝開。
   - **空間折疊紀實變體**：寫紀念日或宏大時代題時，用一個具體地理座標做「樓內三階層切片 → 樓下體力底座與具體物價台詞」上下折疊對比，拒絕空泛抒情。
-  - **概念深評變體**：寫純方法論或產業抽象題時，先拋「極端尺度思想實驗＋算術代價」（如同時調度 3,000 個 Agent 的驗收成本），章節全部寫成動詞短語（「……的能力」），每節用自家實戰案例＋一句冷峻警句收束。
+  - **概念深評變體**：寫純方法論或產業抽象題時，先拋「極端尺度思想實驗＋算術代價」（如同時調度 3,000 個 Agent 的驗收成本）或用「同額消耗雙屬性對照」（如消費品 vs 可複用生產資料）與「比率下降 vs 絕對總量暴漲 × 成本由誰承擔」雙維算術破除單維偏見，章節全部寫成動詞短語（「……的能力」）或短命名，每節用自家實戰案例＋一句冷峻警句收束。
   - **事件長鏈破案變體**：寫多方混戰的突發事件始末時，先用兩句話點出底層荒誕悖論，中段可設一次「假收束反問」製造二次拉升（「所以大家可以散了，對吧？結果隔天……」），結尾可用跨篇自我互文反轉收束。
 
 ### 必備三大節奏齒輪
@@ -81,5 +81,5 @@ description: >-
 
 ## 參考文獻（按需載入）
 
-- 深入理解 199 篇實證規律、四大隱喻母題庫與人設張力：讀取 [references/style-distillation.md](./references/style-distillation.md)
+- 深入理解 200 篇實證規律、四大隱喻母題庫與人設張力：讀取 [references/style-distillation.md](./references/style-distillation.md)
 - 套用三大高頻文體模板或執行 60 秒終審清單：讀取 [references/templates-and-checklists.md](./references/templates-and-checklists.md)
