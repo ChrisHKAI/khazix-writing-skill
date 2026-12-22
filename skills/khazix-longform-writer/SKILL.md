@@ -1,7 +1,7 @@
 ---
 name: khazix-longform-writer
 description: >-
-  Distilled long-form Chinese writing skill modeled on the 2026 203-article
+  Distilled long-form Chinese writing skill modeled on the 2026 204-article
   empirical corpus of Khazix (@Khazix0918) for X Articles and WeChat Official
   Account essays. Use when the user asks to write, rewrite, or de-AI-ify a
   long-form Chinese tech/AI review, tutorial, workflow retrospective, industry
@@ -40,7 +40,7 @@ description: >-
 - **新品首發實測 / 個人系統復盤 / 保姆級教程**：
   - 開頭 4 句直擊時間現場或評論區追問（實測黑馬產品時可用「抱著純看笑話、零預期的心態開測 → 結果被打臉真香」欲揚先抑破冰；回訪曾公開吐槽過的產品時可用「前嫌平反」破冰，先坦承以前罵過一言難盡，再用高頻迭代與帳單耐用度轉折推薦；爆款續作還願文可直接點出前作具體遺憾如「上次那版連人都沒有」並用堆硬體／配額的肉身投入拉起期待；爆款後補交工作流教程時可用「延遲交付誠實破冰」，先坦白初版很爛、亮出資源踩坑帳單說明為何不能急著開幹；偏科型新品可先噴透最大硬傷再轉驚喜「最大的缺點說完了，接下來就是驚喜點」；工具／工作流文可用「道理我都懂，但到底怎麼用」知易行難痛點破冰並否定重型工具門檻；涉及收費或變現教程時，先用「我不道德綁架別人為愛發電」做反何不食肉糜共情）→ 一句短口令切入正題（`那，咱們開始吧。` / `那一個一個說吧。` / `話不多說，我們直接開始。`）→ 使用清晰的 `一、二、三、`（或 `## 1. ...`）分段 → 獨立末節 `寫在最後`（必誠實點出目前最大瑕疵，升維時可搭配「我 1%＋AI 9%＋現實前人 90%」的功勞歸零致敬，或用一句首尾呼應的幽默吐槽／「鄭重聲明滑跪撤回前嫌」回扣，拒絕純吹公關腔）。
   - 進階功能拒絕說明書報菜名：優先用**同一個真實項目**把所有進階命令串珠成生產線；連拋 3～4 個易混高階概念時，先主動喊停（「可能有些朋友已經有點暈了」），再用「解決什麼維度（廣度／深度／確定性／長度）＋ 一句話動作」極簡定錨。
-  - 每節遵循：**痛快先給判斷 → 擺出具體案例／原話／數據（貼完長段英文或原件後必跟一句「說人話就是……」）→ 用一句短話扣回主線**。
+  - 每節遵循：**痛快先給判斷 → 擺出具體案例／原話／數據（貼完長段英文或原件後必跟一句「說人話就是……」，遇到 90%+ 高分飽和區可換算為「剩餘耗時／誤差砍半」，看完神級加速演示先揭穿真實耗時再用「莫欺 AI 此時笨」拉回敬畏；同晚撞車的次要競品更新可用一句隨性括號 `（哦此處 PS 一下：……）` 帶過，不另開水段落）→ 用一句短話扣回主線**。
 - **好書／經典方法論「Prompt 資產化」轉譯文**：
   - 讀完一本好書或名校公開課（如《人生設計課》《人生意義設計課》），不寫傳統讀書筆記，而是提煉書中核心診斷框架並封裝成一段讀者可直接複製運行的交互式 AI Prompt，文末收束於「答案其實一直都在你自己身上」。
 - **人物專訪 / 行業深度觀察 / 個人成長敘事**：
@@ -82,5 +82,5 @@ description: >-
 
 ## 參考文獻（按需載入）
 
-- 深入理解 203 篇實證規律、四大隱喻母題庫與人設張力：讀取 [references/style-distillation.md](./references/style-distillation.md)
+- 深入理解 204 篇實證規律、四大隱喻母題庫與人設張力：讀取 [references/style-distillation.md](./references/style-distillation.md)
 - 套用三大高頻文體模板或執行 60 秒終審清單：讀取 [references/templates-and-checklists.md](./references/templates-and-checklists.md)
