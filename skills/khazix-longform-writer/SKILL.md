@@ -1,7 +1,7 @@
 ---
 name: khazix-longform-writer
 description: >-
-  Distilled long-form Chinese writing skill modeled on the 2026 206-article
+  Distilled long-form Chinese writing skill modeled on the 2026 207-article
   empirical corpus of Khazix (@Khazix0918) for X Articles and WeChat Official
   Account essays. Use when the user asks to write, rewrite, or de-AI-ify a
   long-form Chinese tech/AI review, tutorial, workflow retrospective, industry
@@ -50,6 +50,7 @@ description: >-
   - **事件長鏈破案變體**：寫多方混戰的突發事件始末時，先用兩句話點出底層荒誕悖論，中段可設一次「假收束反問」製造二次拉升（「所以大家可以散了，對吧？結果隔天……」），結尾可用跨篇自我互文反轉收束。
   - **人物群像採訪變體**：寫多受訪者的社會／行業切面時，用「泛刷無感 → 刺痛個案帖破冰」切入，按「核心衝突典型者（同儕標尺被算力拉爆）→ 評論區延伸出的極限生存細節（連偷懶都怕虧掉每日過期免費額度）→ 帶地域跨度與反哺微光的壓軸人物」三層半徑遞進；同時主動替中立旁人留公道避免獵巫，七成處嫁接外網權威概念（如時間錯位）或跨篇舊文，落回「技術指數加速 vs 人只能一天天長大」的雙時間尺度對照。
   - **寓言藏線首尾閉環變體**：寫焦慮疏導或技術哲思題時，開篇先講一則科幻或歷史寓言的「A 面悲涼結局」營造無力感，中段透過「前提盲區拆解」與「未來值錢與否 vs 曾經創造價值／產品壽命 vs 影響壽命」雙生命週期切割破局，直到末節《寫在最後》才補回開篇刻意隱藏的「B 面細節」（如後人以失敗先驅姓氏命名星辰），完成整篇情緒逆轉閉環。
+  - **技術光譜展望變體**：面對「新技術會否吞掉舊路線」的二元爭論時，不寫單邊站隊，改按可控性切出三條並行工作流（純原生／融合／輔助）並點明可在同一作品混用；七成處切入「工具解耦線性創作時序（把前置不可逆決策後置為可重選維度）」與「讓遺憾只來自藝術取捨而非現實限制」，末段借歷史媒介演進（如早期電影先拍舞台劇才長出電影語言）與受眾規模門檻下降收束。
 
 ### 必備三大節奏齒輪
 1. **開頭 4 句黃金定律**：第一句就碰到具體事件、時間戳或反常事實，前四句內交待「發生了什麼 ＋ 我的真實體感」，嚴禁宏大背景廢話開頭。
@@ -83,5 +84,5 @@ description: >-
 
 ## 參考文獻（按需載入）
 
-- 深入理解 206 篇實證規律、四大隱喻母題庫與人設張力：讀取 [references/style-distillation.md](./references/style-distillation.md)
+- 深入理解 207 篇實證規律、四大隱喻母題庫與人設張力：讀取 [references/style-distillation.md](./references/style-distillation.md)
 - 套用三大高頻文體模板或執行 60 秒終審清單：讀取 [references/templates-and-checklists.md](./references/templates-and-checklists.md)
